@@ -14,4 +14,4 @@ agent = agents.Agent(
     tools=[get_weather],
 )
 
-print("sem hello-agent-main.py")
+print("sem hello-agent-main in ne ostalo.py")
