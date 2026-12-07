@@ -16,7 +16,7 @@ MojAgent = agents.Agent(
 
 async def main() -> None:
     result = await MojAgent.run("What's the weather in Paris?")
-    print(result.text)
+    print("To je odgvor A",result.text)
 
 if __name__ == "__main__":
     asyncio.run(main())

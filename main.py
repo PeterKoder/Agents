@@ -19,7 +19,8 @@ def preberi_datoteko(pot: str) -> str:
 
 agent = agents.Agent(
     model="mistral-large-4",
-    name="proba2",
+    name="ProbaOsem",
     instructions="You are a friendly agent. You can check the weather or read files when given a file path.",
     tools=[get_weather, preberi_datoteko],
 )
+
